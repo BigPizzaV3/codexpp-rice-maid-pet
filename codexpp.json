@@ -35,5 +35,9 @@
       "codexpp.riceMaidPet"
     ]
   },
-  "repository": "BigPizzaV3/codexpp-rice-maid-pet"
+  "repository": "BigPizzaV3/codexpp-rice-maid-pet",
+  "preview": "assets/preview.png",
+  "screenshots": [
+    "assets/preview.png"
+  ]
 }
